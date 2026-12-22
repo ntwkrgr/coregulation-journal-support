@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Effective date: November 2, 2026
+Effective date: December 20, 2026
 
 Coregulation Journal is designed as a private journaling app for caregivers. This policy explains what information the app handles and how that information is used.
 
@@ -47,7 +47,7 @@ Practitioners cannot add or change anything. You can stop sharing at any time fr
 
 ## Notifications (Optional)
 
-Notifications are off by default. If you turn them on in Settings, the app shows a notification on your device when someone you share a child profile with adds a behavior log. The notification is created on your device from data that has already synced through iCloud. It shows the child's name and the name of the caregiver who added the log, never the log's details. Coregulation Journal does not run a notification server and does not send journal content through Apple's push notification service; iCloud's own background sync signals carry no journal content. Your iOS notification settings control whether notifications and their previews appear on the lock screen.
+Notifications are off by default. If you allow them when the app asks (once a child profile is shared with a co-parent), or turn them on in Settings, the app shows a notification on your device when someone you share a child profile with adds a behavior log. The notification is created on your device from data that has already synced through iCloud. It shows the child's name and the name of the caregiver who added the log, never the log's details. Coregulation Journal does not run a notification server and does not send journal content through Apple's push notification service; iCloud's own background sync signals carry no journal content. Your iOS notification settings control whether notifications and their previews appear on the lock screen.
 
 ## Export and Import
 
