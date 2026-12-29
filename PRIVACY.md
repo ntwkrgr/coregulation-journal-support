@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Effective date: December 24, 2026
+Effective date: December 29, 2026
 
 Coregulation Journal is designed as a private journaling app for caregivers. This policy explains what information the app handles and how that information is used.
 
@@ -11,6 +11,7 @@ Coregulation Journal stores the information you choose to enter in the app, incl
 - caregiver display name;
 - whether you use the app as a parent, a practitioner, or both, and which view it opens on (stored only on your device and never synced);
 - child profile names and profile colors, and optionally each child's birth month and year, gender, and notes about the child (which may include health information such as a diagnosis, if you choose to enter it);
+- whether Blended Family is turned on for a child;
 - behavior logs, including dates, intensity, duration, antecedents, behavior types, consequences, location, people present, outcomes, contributing factors, and notes;
 - daily quick logs: a rating of how a child's day went (from Great to Difficult), the day it is for, and the display name of the caregiver who first recorded it;
 - parent reaction logs, including emotional state, intensity, responses used, repair status, and notes;
